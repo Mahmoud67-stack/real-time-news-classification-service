@@ -1,0 +1,8 @@
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+pyarrow==20.0.0
+transformers==4.55.4
+httpx==0.28.1
+fastapi==0.115.12
+uvicorn==0.34.2
